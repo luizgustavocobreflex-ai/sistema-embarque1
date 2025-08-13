@@ -1,0 +1,118 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #0d1b2a; /* azul bem escuro */
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start; /* para deixar espaço no topo */
+  padding-top: 100px; /* espaço para o logo fixo */
+  color: #fff; /* texto branco */
+}
+
+/* Logo fixo no topo */
+.header-logo {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1000;
+}
+
+.header-logo img {
+  max-width: 160px;
+  height: auto;
+  filter: drop-shadow(0 0 3px rgba(255,255,255,0.7));
+}
+
+.screen {
+  display: none;
+  width: 380px;
+  margin-top: 20px;
+}
+
+.screen.active {
+  display: block;
+}
+
+.card {
+  background: #142d4c; /* azul escuro */
+  padding: 40px 30px;
+  border-radius: 14px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.7);
+  text-align: center;
+  color: #e0e6f2;
+  position: relative;
+}
+
+h1 {
+  margin-bottom: 24px;
+  color: #a9d6e5; /* azul claro */
+  font-weight: 700;
+}
+
+input {
+  width: 100%;
+  padding: 14px 12px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  border: 1px solid #3a5a78;
+  font-size: 16px;
+  background: #1b3a61;
+  color: #e0e6f2;
+  transition: border-color 0.3s ease, background-color 0.3s ease;
+}
+
+input::placeholder {
+  color: #a9cce3;
+}
+
+input:focus {
+  outline: none;
+  border-color: #58a6ff;
+  background-color: #2a4f85;
+  box-shadow: 0 0 8px rgba(88, 166, 255, 0.7);
+}
+
+button {
+  width: 100%;
+  background: #1f4e79; /* azul médio */
+  border: none;
+  padding: 14px;
+  border-radius: 10px;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+  transition: background-color 0.25s ease;
+}
+
+button:hover {
+  background: #3a72b9; /* azul mais claro */
+}
+
+.btn-logout {
+  margin-top: 30px;
+  background: #bb2d3b;
+}
+
+.btn-logout:hover {
+  background: #d9444f;
+}
+
+.error-msg {
+  color: #ff6b6b;
+  margin-top: 12px;
+  font-weight: 600;
+  min-height: 22px;
+}
+
+.message {
+  margin-top: 14px;
+  font-weight: 600;
+  min-height: 22px;
+  color: #bcd4ec;
+}

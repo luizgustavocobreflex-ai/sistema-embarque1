@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sistema de Embarque - Login</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Logo no topo fixo -->
+  <header class="header-logo">
+    <img src="logo.png" alt="Logo" />
+  </header>
+
+  <!-- Tela de Login -->
+  <section id="login-screen" class="screen active">
+    <div class="card">
+      <h1>Login</h1>
+      <input type="text" id="usuario" placeholder="Usuário" autocomplete="off" />
+      <input type="password" id="senha" placeholder="Senha" autocomplete="off" />
+      <button id="btn-login">Entrar</button>
+      <p id="login-error" class="error-msg"></p>
+    </div>
+  </section>
+
+  <!-- Tela Registro NF -->
+  <section id="nf-screen" class="screen">
+    <div class="card">
+      <h1>Registro Saídas NFs</h1>
+      <input type="text" id="nf-input" placeholder="Digite o número da NF" autocomplete="off" />
+      <button id="btn-send-nf">Registrar NF</button>
+      <p id="nf-msg" class="message"></p>
+      <button id="btn-logout" class="btn-logout">Sair</button>
+    </div>
+  </section>
+
+<script src="script.js"></script>
+</body>
+</html>
